@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Không gian văn hóa Cồng chiêng Tây Nguyên</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf6ed;
+    color: #382b20;
+    line-height: 1.8;
+}
+
+/* THÔNG TIN BÀI THỰC HÀNH */
+.school {
+    background: #302016;
+    color: #f5dfb9;
+    text-align: center;
+    padding: 15px;
+    letter-spacing: 1px;
+}
+
+.school h3 {
+    font-size: 17px;
+}
+
+.school p {
+    font-size: 14px;
+}
+
+/* THANH MENU */
+header {
+    background: #68442b;
+    padding: 17px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #fff2d8;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 9px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f4c879;
+}
+
+/* ẢNH BÌA */
+.hero {
+    min-height: 480px;
+    background:
+    linear-gradient(rgba(20,15,10,0.45), rgba(20,15,10,0.65)),
+    url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 27px;
+    background: #b77b3e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* CÁC PHẦN NỘI DUNG */
+section {
+    padding: 60px 10%;
+}
+
+.section-title {
+    text-align: center;
+    color: #80512f;
+    font-size: 29px;
+    margin-bottom: 25px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.intro p {
+    font-size: 17px;
+}
+
+/* THẺ THÔNG TIN */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 270px;
+    box-shadow: 0 4px 12px #00000012;
+    border-bottom: 4px solid #b77b3e;
+}
+
+.card h3 {
+    color: #86552f;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+/* PHẦN NỀN MÀU */
+.beige {
+    background: #eee2cf;
+}
+
+.content {
+    max-width: 950px;
+    margin: auto;
+}
+
+.content h3 {
+    color: #81502d;
+    margin: 20px 0 8px;
+}
+
+.content p {
+    margin-bottom: 12px;
+}
+
+/* DANH SÁCH */
+.content ul {
+    padding-left: 25px;
+}
+
+.content li {
+    margin-bottom: 8px;
+}
+
+/* KHUNG TRÍCH DẪN */
+.quote {
+    background: #69452d;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* THÀNH VIÊN */
+.members {display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.member {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 7px;
+    border: 1px solid #e1c9a9;
+}
+
+/* CHÂN TRANG */
+footer {
+    background: #302016;
+    color: #f5dfb9;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .members {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- THÔNG TIN NHÓM -->
+<div class="school">
+    <h3>BÀI THỰC HÀNH MÔN TIN HỌC</h3>
+    <p>LỚP 12A13 | NHÓM 2</p>
+</div>
+
+<!-- MENU -->
+<header>
+    <div class="logo">🏞️ VĂN HÓA TÂY NGUYÊN</div>
+
+    <nav>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#disan">Di sản</a>
+        <a href="#nghile">Nghi lễ</a>
+        <a href="#baoton">Bảo tồn</a>
+        <a href="#thanhvien">Thành viên</a>
+    </nav>
+</header>
+
+<!-- BANNER -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>KHÔNG GIAN VĂN HÓA CỒNG CHIÊNG TÂY NGUYÊN</h1>
+
+        <p>
+            Âm vang đại ngàn – Nét đẹp văn hóa của các dân tộc
+            Tây Nguyên.
+        </p>
+
+        <a href="#gioithieu">KHÁM PHÁ NGAY</a>
+    </div>
+</div>
+
+<!-- GIỚI THIỆU -->
+<section id="gioithieu">
+    <div class="intro">
+        <h2 class="section-title">GIỚI THIỆU CHUNG</h2>
+
+        <p>
+            Tây Nguyên là vùng đất nổi tiếng với núi rừng hùng vĩ,
+            những ngôi nhà rông truyền thống và nền văn hóa đa dạng
+            của nhiều dân tộc. Trong đó, cồng chiêng giữ một vị trí
+            đặc biệt trong đời sống tinh thần của người dân nơi đây.
+        </p>
+
+        <p>
+            Không gian văn hóa Cồng chiêng Tây Nguyên không chỉ
+            bao gồm các nhạc cụ cồng chiêng mà còn gắn liền với
+            nghệ nhân, âm nhạc, lễ hội, phong tục và sinh hoạt
+            cộng đồng.
+        </p>
+    </div>
+</section>
+
+<!-- DI SẢN -->
+<section class="beige" id="disan">
+    <h2 class="section-title">DI SẢN VĂN HÓA ĐẶC SẮC</h2>
+
+    <div class="content">
+        <p>
+            Không gian văn hóa Cồng chiêng Tây Nguyên gắn bó với
+            đời sống của nhiều cộng đồng dân tộc như Ê Đê, Gia Rai,
+            Ba Na, Mnông, Xơ Đăng và Cơ Ho.
+        </p>
+
+        <p>
+            Năm 2005, UNESCO công nhận Không gian văn hóa Cồng chiêng
+            Tây Nguyên là Kiệt tác di sản truyền khẩu và phi vật thểcủa nhân loại. Đến năm 2008, di sản được ghi danh vào
+            Danh sách đại diện di sản văn hóa phi vật thể của nhân loại.
+        </p>
+
+        <h3>Giá trị của di sản</h3>
+        <ul>
+            <li>Thể hiện bản sắc văn hóa riêng của các dân tộc Tây Nguyên.</li>
+            <li>Gắn kết các thành viên trong gia đình và cộng đồng làng.</li>
+            <li>Lưu giữ những phong tục, tín ngưỡng và tri thức truyền thống.</li>
+            <li>Góp phần quảng bá hình ảnh văn hóa Việt Nam đến bạn bè quốc tế.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CỒNG CHIÊNG -->
+<section>
+    <h2 class="section-title">CỒNG CHIÊNG VÀ ÂM NHẠC ĐẠI NGÀN</h2>
+
+    <div class="content">
+        <p>
+            Cồng chiêng là nhạc cụ bằng hợp kim đồng, có nhiều
+            kích thước và âm sắc khác nhau. Mỗi chiếc cồng chiêng
+            có thể tạo ra một âm thanh riêng, khi kết hợp lại
+            tạo thành những giai điệu đặc sắc.
+        </p>
+
+        <p>
+            Trong một dàn cồng chiêng, mỗi nghệ nhân đảm nhận
+            một nhạc cụ và phối hợp nhịp nhàng với những người
+            khác. Âm thanh vang vọng giữa núi rừng tạo nên
+            không khí vừa trang nghiêm vừa náo nhiệt.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🔔 Cồng</h3>
+                <p>
+                    Là nhạc cụ có núm ở giữa, tạo nên những âm
+                    thanh trầm bổng tùy theo cách diễn tấu.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🥁 Chiêng</h3>
+                <p>
+                    Là nhạc cụ bằng kim loại có mặt phẳng,
+                    góp phần tạo nên sự phong phú của dàn nhạc.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🎶 Âm nhạc</h3>
+                <p>
+                    Những âm thanh hòa quyện thể hiện đời sống,
+                    tâm tư và tình cảm của cộng đồng.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NGHI LỄ -->
+<section class="beige" id="nghile">
+    <h2 class="section-title">CỒNG CHIÊNG TRONG ĐỜI SỐNG VÀ LỄ HỘI</h2>
+
+    <div class="content">
+        <p>
+            Cồng chiêng xuất hiện trong nhiều hoạt động quan trọng
+            của cộng đồng. Âm thanh cồng chiêng không chỉ để biểu
+            diễn mà còn mang ý nghĩa tinh thần và tín ngưỡng sâu sắc.
+        </p>
+
+        <h3>🌾 Lễ mừng lúa mới</h3>
+        <p>
+            Đây là dịp cộng đồng bày tỏ lòng biết ơn đối vớithiên nhiên, cầu mong mùa màng thuận lợi và cuộc sống
+            ấm no. Tiếng cồng chiêng góp phần tạo nên không khí
+            vui tươi của ngày hội.
+        </p>
+
+        <h3>🏡 Lễ hội của buôn làng</h3>
+        <p>
+            Trong những dịp sinh hoạt cộng đồng, tiếng cồng chiêng
+            vang lên bên nhà rông, gắn kết mọi người và thể hiện
+            tinh thần đoàn kết của buôn làng.
+        </p>
+
+        <h3>🔥 Biểu diễn cồng chiêng và múa xoang</h3>
+        <p>
+            Trong các chương trình giao lưu văn hóa, nghệ nhân
+            biểu diễn cồng chiêng kết hợp với điệu múa xoang.
+            Mọi người cùng hòa mình vào nhịp điệu, tạo nên
+            không khí sôi nổi và gần gũi.
+        </p>
+
+        <h3>🎊 Lễ hội văn hóa cồng chiêng</h3>
+        <p>
+            Các chương trình, ngày hội cồng chiêng được tổ chức
+            tại những địa phương Tây Nguyên nhằm giới thiệu
+            nghệ thuật diễn tấu, phong tục và nét đẹp văn hóa
+            của các dân tộc.
+        </p>
+    </div>
+</section>
+
+<!-- TRANG PHỤC VÀ VĂN HÓA -->
+<section>
+    <h2 class="section-title">SẮC MÀU VĂN HÓA TÂY NGUYÊN</h2>
+
+    <div class="content">
+        <h3>Trang phục truyền thống</h3>
+        <p>
+            Trang phục truyền thống của các dân tộc Tây Nguyên
+            thường có hoa văn thổ cẩm độc đáo, với những màu sắc
+            nổi bật. Mỗi cộng đồng có phong cách trang phục
+            riêng, thể hiện bản sắc và nét đẹp truyền thống.
+        </p>
+
+        <h3>Điệu múa xoang</h3>
+        <p>
+            Múa xoang thường xuất hiện trong các dịp lễ hội
+            và sinh hoạt cộng đồng. Những động tác uyển chuyển
+            theo nhịp cồng chiêng thể hiện tinh thần vui tươi,
+            đoàn kết và gắn bó của người dân.
+        </p>
+
+        <h3>Không gian sinh hoạt cộng đồng</h3>
+        <p>
+            Nhà rông, bến nước và không gian làng truyền thống
+            là những nơi gắn bó với đời sống văn hóa của nhiều
+            cộng đồng dân tộc Tây Nguyên.
+        </p>
+    </div>
+</section>
+
+<!-- BẢO TỒN -->
+<section class="beige" id="baoton">
+    <h2 class="section-title">GIỮ GÌN VÀ PHÁT HUY DI SẢN</h2>
+
+    <div class="content">
+        <p>
+            Trước sự thay đổi của đời sống hiện đại, việc bảo tồn
+            văn hóa cồng chiêng ngày càng trở nên quan trọng.
+            Một số phong tục và môi trường sinh hoạt truyền thống
+            đang có nhiều thay đổi, khiến việc truyền dạy cho
+            thế hệ trẻ gặp không ít khó khăn.
+        </p>
+
+        <h3>Một số giải pháp bảo tồn</h3>
+        <ul>
+            <li>Tổ chức các lớp truyền dạy cồng chiêng cho thế hệ trẻ.</li>
+            <li>Khuyến khích nghệ nhân tiếp tục gìn giữ và truyền lại kinh nghiệm.</li>
+            <li>Duy trì các lễ hội, nghi lễ và hoạt động văn hóa truyền thống.</li>
+            <li>Giới thiệu di sản trong trường học và các hoạt động du lịch.</li>
+            <li>Nâng cao ý thức của cộng đồng trong việc bảo vệ bản sắc văn hóa.</li>
+        </ul>
+
+        <p>
+            Mỗi người, đặc biệt là thế hệ trẻ, cần có ý thức
+            tìm hiểu, trân trọng và góp phần gìn giữ những
+            giá trị văn hóa truyền thống của dân tộc.
+        </p>
+    </div>
+</section>
+
+<!-- THÔNG ĐIỆP -->
+<div class="quote">
+    “Giữ gìn tiếng cồng chiêng là giữ gìn âm vang
+    văn hóa và tâm hồn của đại ngàn Tây Nguyên.”
+</div>
+
+<!-- THÀNH VIÊN -->
+<section id="thanhvien">
+    <h2 class="section-title">THÀNH VIÊN NHÓM 2</h2>
+
+    <p style="text-align:center">
+        Tập thể thực hiện bài thực hành môn Tin học – Lớp 12A13
+    </p>
+
+    <div class="members">
+        <div class="member">Bảo Uyên</div>
+        <div class="member">Diễm Ngọc</div>
+        <div class="member">Quỳnh Thy</div>
+        <div class="member">Quốc Tuấn</div>
+        <div class="member">Hoàng Phượng</div>
+        <div class="member">Su Kưn</div>
+        <div class="member">Vi Nguyễn Thảo Vy</div>
+        <div class="member">Huyền Diệu</div>
+        <div class="member">Thu Trang</div>
+        <div class="member">Bảo Trâm</div>
+        <div class="member">Mai Trang</div>
+    </div>
+</section>
+
+<!-- CHÂN TRANG -->
+<footer>
+    <h3>KHÔNG GIAN VĂN HÓA CỒNG CHIÊNG TÂY NGUYÊN</h3>
+    <p>Bài thực hành môn Tin học – Lớp 12A13 – Nhóm 2</p>
+    <p>Trân trọng những giá trị văn hóa truyền thống Việt Nam.</p>
+</footer>
+
+</body>
+</html>
